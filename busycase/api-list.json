@@ -1,7 +1,8 @@
 {
+  "brand": "busycase",
   "v": 1,
-  "issued": "2026-12-05T10:00:17Z",
-  "expires": "2027-12-05T10:00:17Z",
+  "issued": "2026-12-05T10:03:25Z",
+  "expires": "2027-12-05T10:03:25Z",
   "apis": [
     "https://games-api-1.busycase.com",
     "https://api.30041973.xyz",
