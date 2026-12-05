@@ -1,0 +1,13 @@
+{
+  "v": 1,
+  "issued": "2026-12-05T10:00:17Z",
+  "expires": "2027-12-05T10:00:17Z",
+  "apis": [
+    "https://games-api-1.busycase.com",
+    "https://api.30041973.xyz",
+    "https://games-api.busycase.net",
+    "https://games-api.x-doo.com"
+  ],
+  "blocked": [],
+  "min_list_v": 1
+}
